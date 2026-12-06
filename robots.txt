@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elbroker.github.io/aptologia-estudios-comparar-alquiler-colombia-b/sitemap.xml
